@@ -1,0 +1,16 @@
+{
+  "transactions": [
+    {
+      "name": "buy",
+      "amount": "400",
+      "type": "expense",
+      "id": 2
+    },
+    {
+      "name": "dfasf",
+      "type": "income",
+      "amount": 3444,
+      "id": 3
+    }
+  ]
+}
